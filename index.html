@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LMYgames - The CAPTCHA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+        <div id="ui-overlay">
+            <button class="ui-btn" id="btn-achievements">🏆 Achievements</button>
+            <button class="ui-btn" id="btn-save">💾 Save .LMYcaptcha</button>
+            <button class="ui-btn" id="btn-save-plus">💾 Save .LMYcaptchaPlus</button>
+            <button class="ui-btn" id="btn-load">📂 Load</button>
+        </div>
+
+        <div id="stage-display">Stage 1</div>
+        <div id="save-indicator">✅ Saved!</div>
+        <div id="mini-popup"></div>
+
+        <div id="achievement-panel">
+            <h2>🏆 Achievements</h2>
+            <div id="achievement-list"></div>
+            <button class="ui-btn" id="btn-playtime" style="width:100%;margin-top:8px;">⏱️ Show Playtime</button>
+            <button class="ui-btn" id="btn-close-achievements" style="width:100%;margin-top:4px;">Close</button>
+        </div>
+
+        <div id="input-overlay">
+            <input type="text" id="text-input" class="math-input" placeholder="Type answer and press Enter..." autocomplete="off">
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

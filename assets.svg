@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f5c518" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#f5c518" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Cat silhouette for Stage 20 -->
+  <g id="cat" transform="translate(400,300)">
+    <!-- Body -->
+    <ellipse cx="0" cy="20" rx="35" ry="25" fill="#ffa502"/>
+    <!-- Head -->
+    <circle cx="0" cy="-15" r="22" fill="#ffa502"/>
+    <!-- Ears -->
+    <polygon points="-18,-28 -8,-50 2,-28" fill="#ffa502"/>
+    <polygon points="18,-28 8,-50 -2,-28" fill="#ffa502"/>
+    <polygon points="-14,-32 -8,-45 -2,-32" fill="#ff7b9e"/>
+    <polygon points="14,-32 8,-45 2,-32" fill="#ff7b9e"/>
+    <!-- Eyes -->
+    <ellipse cx="-9" cy="-18" rx="5" ry="6" fill="#1a1a2e"/>
+    <ellipse cx="9" cy="-18" rx="5" ry="6" fill="#1a1a2e"/>
+    <circle cx="-7" cy="-20" r="2" fill="#fff"/>
+    <circle cx="11" cy="-20" r="2" fill="#fff"/>
+    <!-- Nose -->
+    <polygon points="0,-10 -4,-6 4,-6" fill="#ff7b9e"/>
+    <!-- Mouth -->
+    <path d="M-4,-6 Q0,-2 4,-6" fill="none" stroke="#1a1a2e" stroke-width="1.5"/>
+    <!-- Tail -->
+    <path d="M30,25 Q55,10 50,-10 Q48,-15 45,-10" fill="none" stroke="#ffa502" stroke-width="5" stroke-linecap="round"/>
+    <!-- Whiskers -->
+    <line x1="-20" y1="-12" x2="-35" y2="-18" stroke="#1a1a2e" stroke-width="1"/>
+    <line x1="-20" y1="-8" x2="-35" y2="-6" stroke="#1a1a2e" stroke-width="1"/>
+    <line x1="20" y1="-12" x2="35" y2="-18" stroke="#1a1a2e" stroke-width="1"/>
+    <line x1="20" y1="-8" x2="35" y2="-6" stroke="#1a1a2e" stroke-width="1"/>
+  </g>
+
+  <!-- Sword for Stage 37 -->
+  <g id="sword" transform="translate(600,400)">
+    <rect x="-3" y="10" width="6" height="40" rx="2" fill="#888"/>
+    <rect x="-5" y="45" width="10" height="6" rx="2" fill="#8B4513"/>
+    <polygon points="0,-30 -12,10 12,10" fill="#ccc"/>
+    <line x1="0" y1="-30" x2="0" y2="10" stroke="#fff" stroke-width="1.5" opacity="0.5"/>
+  </g>
+
+  <!-- Checkmark icon -->
+  <g id="checkmark" transform="translate(200,500)">
+    <circle cx="0" cy="0" r="20" fill="#2ed573"/>
+    <polyline points="-10,2 -3,10 12,-8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Robot icon -->
+  <g id="robot" transform="translate(100,500)">
+    <rect x="-15" y="-20" width="30" height="35" rx="5" fill="#888"/>
+    <rect x="-22" y="-8" width="8" height="15" rx="3" fill="#888"/>
+    <rect x="14" y="-8" width="8" height="15" rx="3" fill="#888"/>
+    <circle cx="-6" cy="-10" r="4" fill="#ff4757"/>
+    <circle cx="6" cy="-10" r="4" fill="#ff4757"/>
+    <rect x="-8" y="2" width="16" height="3" rx="1" fill="#333"/>
+    <rect x="-4" y="8" width="8" height="6" rx="1" fill="#333"/>
+    <rect x="-5" y="14" width="10" height="2" rx="1" fill="#333"/>
+  </g>
+
+  <!-- LMY Logo text style decoration -->
+  <g id="lmy-logo" transform="translate(400,100)">
+    <text x="0" y="0" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="bold" fill="#e94560" letter-spacing="2">LMY</text>
+    <text x="0" y="22" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#f5c518" letter-spacing="4">GAMES</text>
+  </g>
+
+  <!-- Trophy -->
+  <g id="trophy" transform="translate(700,500)">
+    <rect x="-12" y="-5" width="24" height="30" rx="3" fill="#f5c518"/>
+    <rect x="-20" y="-25" width="12" height="20" rx="4" fill="#f5c518"/>
+    <rect x="8" y="-25" width="12" height="20" rx="4" fill="#f5c518"/>
+    <rect x="-8" y="-30" width="16" height="10" rx="3" fill="#ffda44"/>
+    <circle cx="0" cy="-25" r="4" fill="#ffda44"/>
+  </g>
+</svg>
